@@ -18,6 +18,9 @@ class Solution:
             if (right-left) + 1 == k:
                 minCount = min(minCount, currCount)
 
+                if minCount == 0:
+                    return 0
+
         return minCount
 
 
