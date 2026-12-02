@@ -16,7 +16,7 @@ class Solution:
                 countDict[s[right]] = 1
 
             
-            while max(countDict.values()) > 2:
+            while countDict[s[right]] > 2:
 
                 countDict[s[left]] -= 1
 
