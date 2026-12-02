@@ -15,7 +15,7 @@ class Solution:
 
         requiredCount = len(s) // 4
         
-        if max(charCount.values()) == requiredCount:
+        if max(charCount.values()) <= requiredCount:
             return 0
 
         for right in range(len(s)):
