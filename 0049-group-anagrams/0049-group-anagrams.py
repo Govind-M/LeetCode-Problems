@@ -1,38 +1,15 @@
 class Solution:
     def groupAnagrams(self, strs: list[str]) -> list[list[str]]:
-
-        # anagrammap = {}
-
-        # for word in strs:
-        #     sorted_key = "".join(sorted(word))
-        #     if sorted_key not in anagrammap:
-        #         anagrammap[sorted_key] = []
-        #     anagrammap[sorted_key].append(word)
-
-        
-        # return list(anagrammap.values())
-
-
-        anagrammap = {}
+        anagramMap = {}
 
         for word in strs:
 
-            count = [0] * 26
+            sorted_word = "".join(sorted(word))
 
-            for char in word:
-                count[ord(char) - ord('a')] += 1
+            if sorted_word in anagramMap:
+                anagramMap[sorted_word].append(word)
+            else:
+                anagramMap[sorted_word] = [word]
 
-            count_key = tuple(count)
+        return list(anagramMap.values())
             
-            if count_key not in anagrammap:
-                anagrammap[count_key] = []
-
-            anagrammap[count_key].append(word)
-
-        
-        return list(anagrammap.values())
-
-            
-            
-
-                
