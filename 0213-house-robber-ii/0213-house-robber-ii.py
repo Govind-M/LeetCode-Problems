@@ -1,23 +1,29 @@
 class Solution:
     def rob(self, nums: list[int]) -> int:
+        
+        dp = {}
 
         n = len(nums)
 
         if n == 1:
             return nums[0]
 
-        def helperRob(start,end):
+        def fn(i,end):
 
-            p2 = p1 = 0
+            if i >= end:
+                return 0
+            
+            if (i,end) in dp:
+                return dp[(i,end)]
 
-            for i in range(start,end):
+            rob = nums[i] + fn(i+2, end)
+            skip = fn(i+1,end)
 
-                curr = max(p2+nums[i],p1)
-                p2 = p1
-                p1 = curr
+            dp[(i,end)] = max(rob,skip)
 
-            return p1
-
+            return dp[(i,end)]
         
-        return max(helperRob(0,n-1),helperRob(1,n))
+        exclude_last = fn(0,n-1)
+        exclude_first = fn(1,n)
 
+        return max(exclude_last,exclude_first)
