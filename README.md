@@ -335,6 +335,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1137-n-th-tribonacci-number](https://github.com/Govind-M/LeetCode-Problems/tree/master/1137-n-th-tribonacci-number) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Govind-M/LeetCode-Problems/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [2140-solving-questions-with-brainpower](https://github.com/Govind-M/LeetCode-Problems/tree/master/2140-solving-questions-with-brainpower) |
+| [2320-count-number-of-ways-to-place-houses](https://github.com/Govind-M/LeetCode-Problems/tree/master/2320-count-number-of-ways-to-place-houses) |
 ## String Matching
 |  |
 | ------- |
