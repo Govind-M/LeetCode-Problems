@@ -135,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2553-separate-the-digits-in-an-array](https://github.com/Govind-M/LeetCode-Problems/tree/master/2553-separate-the-digits-in-an-array) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Govind-M/LeetCode-Problems/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3010-divide-an-array-into-subarrays-with-minimum-cost-i](https://github.com/Govind-M/LeetCode-Problems/tree/master/3010-divide-an-array-into-subarrays-with-minimum-cost-i) |
+| [3186-maximum-total-damage-with-spell-casting](https://github.com/Govind-M/LeetCode-Problems/tree/master/3186-maximum-total-damage-with-spell-casting) |
 ## Math
 |  |
 | ------- |
@@ -175,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Govind-M/LeetCode-Problems/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Govind-M/LeetCode-Problems/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Govind-M/LeetCode-Problems/tree/master/3090-maximum-length-substring-with-two-occurrences) |
+| [3186-maximum-total-damage-with-spell-casting](https://github.com/Govind-M/LeetCode-Problems/tree/master/3186-maximum-total-damage-with-spell-casting) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -230,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/Govind-M/LeetCode-Problems/tree/master/1004-max-consecutive-ones-iii) |
 | [1208-get-equal-substrings-within-budget](https://github.com/Govind-M/LeetCode-Problems/tree/master/1208-get-equal-substrings-within-budget) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/Govind-M/LeetCode-Problems/tree/master/2024-maximize-the-confusion-of-an-exam) |
+| [3186-maximum-total-damage-with-spell-casting](https://github.com/Govind-M/LeetCode-Problems/tree/master/3186-maximum-total-damage-with-spell-casting) |
 ## Interactive
 |  |
 | ------- |
@@ -261,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Govind-M/LeetCode-Problems/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0658-find-k-closest-elements](https://github.com/Govind-M/LeetCode-Problems/tree/master/0658-find-k-closest-elements) |
 | [0876-middle-of-the-linked-list](https://github.com/Govind-M/LeetCode-Problems/tree/master/0876-middle-of-the-linked-list) |
+| [3186-maximum-total-damage-with-spell-casting](https://github.com/Govind-M/LeetCode-Problems/tree/master/3186-maximum-total-damage-with-spell-casting) |
 ## Sliding Window
 |  |
 | ------- |
@@ -298,6 +302,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0658-find-k-closest-elements](https://github.com/Govind-M/LeetCode-Problems/tree/master/0658-find-k-closest-elements) |
 | [0912-sort-an-array](https://github.com/Govind-M/LeetCode-Problems/tree/master/0912-sort-an-array) |
 | [3010-divide-an-array-into-subarrays-with-minimum-cost-i](https://github.com/Govind-M/LeetCode-Problems/tree/master/3010-divide-an-array-into-subarrays-with-minimum-cost-i) |
+| [3186-maximum-total-damage-with-spell-casting](https://github.com/Govind-M/LeetCode-Problems/tree/master/3186-maximum-total-damage-with-spell-casting) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -336,6 +341,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Govind-M/LeetCode-Problems/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [2140-solving-questions-with-brainpower](https://github.com/Govind-M/LeetCode-Problems/tree/master/2140-solving-questions-with-brainpower) |
 | [2320-count-number-of-ways-to-place-houses](https://github.com/Govind-M/LeetCode-Problems/tree/master/2320-count-number-of-ways-to-place-houses) |
+| [3186-maximum-total-damage-with-spell-casting](https://github.com/Govind-M/LeetCode-Problems/tree/master/3186-maximum-total-damage-with-spell-casting) |
 ## String Matching
 |  |
 | ------- |
@@ -516,6 +522,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Govind-M/LeetCode-Problems/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/Govind-M/LeetCode-Problems/tree/master/0387-first-unique-character-in-a-string) |
+| [3186-maximum-total-damage-with-spell-casting](https://github.com/Govind-M/LeetCode-Problems/tree/master/3186-maximum-total-damage-with-spell-casting) |
 ## Merge Sort
 |  |
 | ------- |
