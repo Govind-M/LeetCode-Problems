@@ -134,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2185-counting-words-with-a-given-prefix](https://github.com/Govind-M/LeetCode-Problems/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Govind-M/LeetCode-Problems/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2553-separate-the-digits-in-an-array](https://github.com/Govind-M/LeetCode-Problems/tree/master/2553-separate-the-digits-in-an-array) |
+| [2830-maximize-the-profit-as-the-salesman](https://github.com/Govind-M/LeetCode-Problems/tree/master/2830-maximize-the-profit-as-the-salesman) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Govind-M/LeetCode-Problems/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3010-divide-an-array-into-subarrays-with-minimum-cost-i](https://github.com/Govind-M/LeetCode-Problems/tree/master/3010-divide-an-array-into-subarrays-with-minimum-cost-i) |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/Govind-M/LeetCode-Problems/tree/master/3186-maximum-total-damage-with-spell-casting) |
@@ -176,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Govind-M/LeetCode-Problems/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2008-maximum-earnings-from-taxi](https://github.com/Govind-M/LeetCode-Problems/tree/master/2008-maximum-earnings-from-taxi) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Govind-M/LeetCode-Problems/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
+| [2830-maximize-the-profit-as-the-salesman](https://github.com/Govind-M/LeetCode-Problems/tree/master/2830-maximize-the-profit-as-the-salesman) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Govind-M/LeetCode-Problems/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Govind-M/LeetCode-Problems/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/Govind-M/LeetCode-Problems/tree/master/3186-maximum-total-damage-with-spell-casting) |
@@ -235,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1208-get-equal-substrings-within-budget](https://github.com/Govind-M/LeetCode-Problems/tree/master/1208-get-equal-substrings-within-budget) |
 | [2008-maximum-earnings-from-taxi](https://github.com/Govind-M/LeetCode-Problems/tree/master/2008-maximum-earnings-from-taxi) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/Govind-M/LeetCode-Problems/tree/master/2024-maximize-the-confusion-of-an-exam) |
+| [2830-maximize-the-profit-as-the-salesman](https://github.com/Govind-M/LeetCode-Problems/tree/master/2830-maximize-the-profit-as-the-salesman) |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/Govind-M/LeetCode-Problems/tree/master/3186-maximum-total-damage-with-spell-casting) |
 ## Interactive
 |  |
@@ -305,6 +308,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0658-find-k-closest-elements](https://github.com/Govind-M/LeetCode-Problems/tree/master/0658-find-k-closest-elements) |
 | [0912-sort-an-array](https://github.com/Govind-M/LeetCode-Problems/tree/master/0912-sort-an-array) |
 | [2008-maximum-earnings-from-taxi](https://github.com/Govind-M/LeetCode-Problems/tree/master/2008-maximum-earnings-from-taxi) |
+| [2830-maximize-the-profit-as-the-salesman](https://github.com/Govind-M/LeetCode-Problems/tree/master/2830-maximize-the-profit-as-the-salesman) |
 | [3010-divide-an-array-into-subarrays-with-minimum-cost-i](https://github.com/Govind-M/LeetCode-Problems/tree/master/3010-divide-an-array-into-subarrays-with-minimum-cost-i) |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/Govind-M/LeetCode-Problems/tree/master/3186-maximum-total-damage-with-spell-casting) |
 ## Heap (Priority Queue)
@@ -346,6 +350,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2008-maximum-earnings-from-taxi](https://github.com/Govind-M/LeetCode-Problems/tree/master/2008-maximum-earnings-from-taxi) |
 | [2140-solving-questions-with-brainpower](https://github.com/Govind-M/LeetCode-Problems/tree/master/2140-solving-questions-with-brainpower) |
 | [2320-count-number-of-ways-to-place-houses](https://github.com/Govind-M/LeetCode-Problems/tree/master/2320-count-number-of-ways-to-place-houses) |
+| [2830-maximize-the-profit-as-the-salesman](https://github.com/Govind-M/LeetCode-Problems/tree/master/2830-maximize-the-profit-as-the-salesman) |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/Govind-M/LeetCode-Problems/tree/master/3186-maximum-total-damage-with-spell-casting) |
 ## String Matching
 |  |
