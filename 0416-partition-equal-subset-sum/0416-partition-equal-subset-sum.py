@@ -1,6 +1,9 @@
 class Solution:
     def canPartition(self, nums: list[int]) -> bool:
 
+        dp = {}
+
+        n = len(nums)
         total = sum(nums)
 
         if total % 2 != 0:
@@ -8,29 +11,24 @@ class Solution:
 
         target = total // 2
 
-        n = len(nums)
+        def fn(i, remaining):
 
-        dp = [[None] * (target + 1) for _ in range(n)]
-
-        def fn(remSum, start):
-
-            if remSum == 0:
+            if remaining == 0:
                 return True
 
-            if remSum < 0 or start == n:
+            if i >= n:
                 return False
 
-            if dp[start][remSum] is not None:
-                return dp[start][remSum]
+            if (i, remaining) in dp:
+                return dp[(i, remaining)]
 
-            
-            pick = fn(remSum - nums[start], start + 1)
+            take = False
 
-            
-            not_pick = fn(remSum, start + 1)
+            if nums[i] <= remaining:
+                take = fn(i + 1, remaining - nums[i])
 
-            dp[start][remSum] = pick or not_pick
+            dp[(i, remaining)] = take or fn(i + 1, remaining)
 
-            return dp[start][remSum]
+            return dp[(i, remaining)]
 
-        return fn(target, 0)
+        return fn(0, target)
